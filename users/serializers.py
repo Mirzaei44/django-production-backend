@@ -1,15 +1,10 @@
-from django.contrib.auth import get_user_model
 from rest_framework import serializers
+from .services.auth_service import AuthService
 
-User = get_user_model()
 
-
-class RegisterSerializer(serializers.ModelSerializer):
+class RegisterSerializer(serializers.Serializer):
+    email = serializers.EmailField()
     password = serializers.CharField(write_only=True, min_length=8)
 
-    class Meta:
-        model = User
-        fields = ("id", "email", "password")
-
     def create(self, validated_data):
-        return User.objects.create_user(**validated_data)
+        return AuthService.create_user(**validated_data)
