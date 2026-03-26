@@ -108,3 +108,18 @@ INFO 2026-03-26 14:27:52,166 autoreload /Users/mohamadmirzaei/pro_backend_projec
 INFO 2026-03-26 14:27:52,524 autoreload Watching for file changes with StatReloader
 INFO 2026-03-26 14:28:02,035 autoreload /Users/mohamadmirzaei/pro_backend_project/config/settings.py changed, reloading.
 INFO 2026-03-26 14:28:02,397 autoreload Watching for file changes with StatReloader
+INFO 2026-03-26 14:29:49,469 autoreload /Users/mohamadmirzaei/pro_backend_project/config/settings.py changed, reloading.
+INFO 2026-03-26 14:29:49,988 autoreload Watching for file changes with StatReloader
+INFO 2026-03-26 14:29:56,379 autoreload /Users/mohamadmirzaei/pro_backend_project/config/settings.py changed, reloading.
+INFO 2026-03-26 14:29:56,769 autoreload Watching for file changes with StatReloader
+INFO 2026-03-26 14:32:40,528 autoreload /Users/mohamadmirzaei/pro_backend_project/config/settings.py changed, reloading.
+INFO 2026-03-26 14:32:41,129 autoreload Watching for file changes with StatReloader
+INFO 2026-03-26 14:32:44,434 autoreload /Users/mohamadmirzaei/pro_backend_project/config/settings.py changed, reloading.
+INFO 2026-03-26 14:32:44,787 autoreload Watching for file changes with StatReloader
+WARNING 2026-03-26 14:33:24,885 log Unauthorized: /api/v1/orders/
+INFO 2026-03-26 14:39:53,339 autoreload /Users/mohamadmirzaei/pro_backend_project/config/settings.py changed, reloading.
+INFO 2026-03-26 14:39:53,936 autoreload Watching for file changes with StatReloader
+INFO 2026-03-26 14:39:57,205 autoreload /Users/mohamadmirzaei/pro_backend_project/config/settings.py changed, reloading.
+INFO 2026-03-26 14:39:57,559 autoreload Watching for file changes with StatReloader
+INFO 2026-03-26 14:40:02,923 autoreload /Users/mohamadmirzaei/pro_backend_project/config/settings.py changed, reloading.
+INFO 2026-03-26 14:40:03,279 autoreload Watching for file changes with StatReloader
