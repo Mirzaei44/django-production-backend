@@ -85,3 +85,16 @@ INFO 2026-03-26 14:05:03,809 autoreload Watching for file changes with StatReloa
 INFO 2026-03-26 14:05:08,049 autoreload /app/config/settings.py changed, reloading.
 INFO 2026-03-26 14:05:08,474 autoreload /Users/mohamadmirzaei/pro_backend_project/config/settings.py changed, reloading.
 INFO 2026-03-26 14:05:08,887 autoreload Watching for file changes with StatReloader
+INFO 2026-03-26 14:16:29,662 autoreload /Users/mohamadmirzaei/pro_backend_project/orders/models.py changed, reloading.
+INFO 2026-03-26 14:16:30,180 autoreload Watching for file changes with StatReloader
+WARNING 2026-03-26 14:19:12,219 log Not Found: /api/v1/orders/
+WARNING 2026-03-26 14:20:07,855 log Not Found: /api/v1/orders/
+-03-26 14:17:59,259 autoreload Watching for file changes with StatReloader
+INFO 2026-03-26 14:22:49,381 autoreload /Users/mohamadmirzaei/pro_backend_project/orders/views.py changed, reloading.
+INFO 2026-03-26 14:22:49,953 autoreload Watching for file changes with StatReloader
+INFO 2026-03-26 14:23:05,683 autoreload /Users/mohamadmirzaei/pro_backend_project/orders/urls.py changed, reloading.
+INFO 2026-03-26 14:23:06,161 autoreload Watching for file changes with StatReloader
+INFO 2026-03-26 14:23:12,584 autoreload /Users/mohamadmirzaei/pro_backend_project/orders/serializers.py changed, reloading.
+INFO 2026-03-26 14:23:12,935 autoreload Watching for file changes with StatReloader
+INFO 2026-03-26 14:23:20,345 autoreload /Users/mohamadmirzaei/pro_backend_project/orders/services/order_service.py changed, reloading.
+INFO 2026-03-26 14:23:20,702 autoreload Watching for file changes with StatReloader

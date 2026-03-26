@@ -23,6 +23,7 @@ urlpatterns = [
     path("api/v1/auth/", include("users.urls")),
     path("api/v1/products/", include("products.urls")),
     path("api/schema/", SpectacularAPIView.as_view(), name="schema"),
-path("api/docs/", SpectacularSwaggerView.as_view(url_name="schema")),
-path("health/", include("health.urls")),
+    path("api/docs/", SpectacularSwaggerView.as_view(url_name="schema")),
+    path("health/", include("health.urls")),
+    path("api/v1/orders/", include("orders.urls")),
 ]
