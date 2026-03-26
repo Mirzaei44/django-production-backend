@@ -98,3 +98,13 @@ INFO 2026-03-26 14:23:12,584 autoreload /Users/mohamadmirzaei/pro_backend_projec
 INFO 2026-03-26 14:23:12,935 autoreload Watching for file changes with StatReloader
 INFO 2026-03-26 14:23:20,345 autoreload /Users/mohamadmirzaei/pro_backend_project/orders/services/order_service.py changed, reloading.
 INFO 2026-03-26 14:23:20,702 autoreload Watching for file changes with StatReloader
+INFO 2026-03-26 14:27:36,960 autoreload /Users/mohamadmirzaei/pro_backend_project/config/settings.py changed, reloading.
+INFO 2026-03-26 14:27:37,496 autoreload Watching for file changes with StatReloader
+INFO 2026-03-26 14:27:38,721 autoreload /Users/mohamadmirzaei/pro_backend_project/config/settings.py changed, reloading.
+INFO 2026-03-26 14:27:39,041 autoreload Watching for file changes with StatReloader
+INFO 2026-03-26 14:27:42,298 autoreload /Users/mohamadmirzaei/pro_backend_project/config/settings.py changed, reloading.
+INFO 2026-03-26 14:27:42,636 autoreload Watching for file changes with StatReloader
+INFO 2026-03-26 14:27:52,166 autoreload /Users/mohamadmirzaei/pro_backend_project/config/settings.py changed, reloading.
+INFO 2026-03-26 14:27:52,524 autoreload Watching for file changes with StatReloader
+INFO 2026-03-26 14:28:02,035 autoreload /Users/mohamadmirzaei/pro_backend_project/config/settings.py changed, reloading.
+INFO 2026-03-26 14:28:02,397 autoreload Watching for file changes with StatReloader
