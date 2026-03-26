@@ -67,3 +67,21 @@ WARNING 2026-03-26 14:03:53,928 log Too Many Requests: /health/
 WARNING 2026-03-26 14:03:53,942 log Too Many Requests: /health/
 WARNING 2026-03-26 14:03:53,956 log Too Many Requests: /health/
 WARNING 2026-03-26 14:03:53,969 log Too Many Requests: /health/
+INFO 2026-03-26 14:04:39,715 autoreload /app/config/settings.py changed, reloading.
+INFO 2026-03-26 14:04:40,073 autoreload /Users/mohamadmirzaei/pro_backend_project/config/settings.py changed, reloading.
+INFO 2026-03-26 14:04:40,595 autoreload Watching for file changes with StatReloader
+INFO 2026-03-26 14:04:46,837 autoreload /app/config/settings.py changed, reloading.
+INFO 2026-03-26 14:04:46,973 autoreload /Users/mohamadmirzaei/pro_backend_project/config/settings.py changed, reloading.
+INFO 2026-03-26 14:04:47,336 autoreload Watching for file changes with StatReloader
+INFO 2026-03-26 14:04:47,644 autoreload Watching for file changes with StatReloader
+INFO 2026-03-26 14:04:59,989 autoreload /Users/mohamadmirzaei/pro_backend_project/config/settings.py changed, reloading.
+INFO 2026-03-26 14:05:00,055 autoreload /app/config/settings.py changed, reloading.
+INFO 2026-03-26 14:05:00,525 autoreload Watching for file changes with StatReloader
+INFO 2026-03-26 14:05:00,865 autoreload Watching for file changes with StatReloader
+INFO 2026-03-26 14:05:02,756 autoreload /Users/mohamadmirzaei/pro_backend_project/config/settings.py changed, reloading.
+INFO 2026-03-26 14:05:03,032 autoreload /app/config/settings.py changed, reloading.
+INFO 2026-03-26 14:05:03,106 autoreload Watching for file changes with StatReloader
+INFO 2026-03-26 14:05:03,809 autoreload Watching for file changes with StatReloader
+INFO 2026-03-26 14:05:08,049 autoreload /app/config/settings.py changed, reloading.
+INFO 2026-03-26 14:05:08,474 autoreload /Users/mohamadmirzaei/pro_backend_project/config/settings.py changed, reloading.
+INFO 2026-03-26 14:05:08,887 autoreload Watching for file changes with StatReloader
