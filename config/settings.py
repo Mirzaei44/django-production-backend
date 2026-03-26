@@ -39,6 +39,7 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
      'rest_framework',
 'django_filters',
+'drf_spectacular',
     'users',
     'products',
     'orders',
@@ -151,6 +152,7 @@ REST_FRAMEWORK = {
     ],
     "DEFAULT_PAGINATION_CLASS": "rest_framework.pagination.PageNumberPagination",
     "PAGE_SIZE": 10,
+    "DEFAULT_SCHEMA_CLASS": "drf_spectacular.openapi.AutoSchema",
 }
 from datetime import timedelta
 
@@ -163,3 +165,11 @@ SIMPLE_JWT = {
 }
 
 AUTH_USER_MODEL = "users.User"
+
+
+
+SPECTACULAR_SETTINGS = {
+    "TITLE": "Pro Backend API",
+    "DESCRIPTION": "Production-ready backend project",
+    "VERSION": "1.0.0",
+}
