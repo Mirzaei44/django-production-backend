@@ -58,3 +58,12 @@ INFO 2026-03-26 14:01:24,568 autoreload /Users/mohamadmirzaei/pro_backend_projec
 INFO 2026-03-26 14:01:24,947 autoreload Watching for file changes with StatReloader
 INFO 2026-03-26 14:01:25,274 autoreload Watching for file changes with StatReloader
 INFO 2026-03-26 14:02:06,336 autoreload Watching for file changes with StatReloader
+INFO 2026-03-26 14:03:01,525 autoreload /Users/mohamadmirzaei/pro_backend_project/config/settings.py changed, reloading.
+INFO 2026-03-26 14:03:01,671 autoreload /app/config/settings.py changed, reloading.
+INFO 2026-03-26 14:03:02,050 autoreload Watching for file changes with StatReloader
+INFO 2026-03-26 14:03:02,540 autoreload Watching for file changes with StatReloader
+WARNING 2026-03-26 14:03:53,915 log Too Many Requests: /health/
+WARNING 2026-03-26 14:03:53,928 log Too Many Requests: /health/
+WARNING 2026-03-26 14:03:53,942 log Too Many Requests: /health/
+WARNING 2026-03-26 14:03:53,956 log Too Many Requests: /health/
+WARNING 2026-03-26 14:03:53,969 log Too Many Requests: /health/
