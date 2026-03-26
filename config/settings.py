@@ -44,6 +44,7 @@ INSTALLED_APPS = [
     'products',
     'orders',
     'rest_framework_simplejwt',
+    'health',
 ]
 
 MIDDLEWARE = [
@@ -173,4 +174,38 @@ SPECTACULAR_SETTINGS = {
     "TITLE": "Pro Backend API",
     "DESCRIPTION": "Production-ready backend project",
     "VERSION": "1.0.0",
+}
+
+
+
+
+
+LOGGING = {
+    "version": 1,
+    "disable_existing_loggers": False,
+    "formatters": {
+        "verbose": {
+            "format": "{levelname} {asctime} {module} {message}",
+            "style": "{",
+        },
+        "simple": {
+            "format": "{levelname} {message}",
+            "style": "{",
+        },
+    },
+    "handlers": {
+        "console": {
+            "class": "logging.StreamHandler",
+            "formatter": "simple",
+        },
+        "file": {
+            "class": "logging.FileHandler",
+            "filename": "logs/app.log",
+            "formatter": "verbose",
+        },
+    },
+    "root": {
+        "handlers": ["console", "file"],
+        "level": "INFO",
+    },
 }
