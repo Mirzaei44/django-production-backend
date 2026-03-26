@@ -43,3 +43,9 @@ INFO 2026-03-26 13:53:53,140 autoreload Watching for file changes with StatReloa
 INFO 2026-03-26 13:53:59,531 autoreload /Users/mohamadmirzaei/pro_backend_project/config/settings.py changed, reloading.
 INFO 2026-03-26 13:53:59,865 autoreload Watching for file changes with StatReloader
 INFO 2026-03-26 13:55:05,444 autoreload Watching for file changes with StatReloader
+INFO 2026-03-26 13:57:01,912 autoreload /app/products/services/product_service.py changed, reloading.
+oduct_service.py changed, reloading.
+INFO 2026-03-26 13:57:01,943 autoreload Watching for file changes with StatReloader
+INFO 2026-03-26 13:57:02,725 autoreload Watching for file changes with StatReloader
+WARNING 2026-03-26 13:57:11,210 log Unauthorized: /api/v1/products/
+WARNING 2026-03-26 13:57:48,066 log Unauthorized: /api/v1/auth/login/

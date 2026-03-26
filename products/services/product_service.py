@@ -1,12 +1,15 @@
 from django.shortcuts import get_object_or_404
 
 from products.models import Product
+from products.tasks import log_product_created
 
 
 class ProductService:
     @staticmethod
     def create_product(owner, **data):
-        return Product.objects.create(owner=owner, **data)
+        product = Product.objects.create(owner=owner, **data)
+        log_product_created.delay(product.id, product.name)
+        return product
 
     @staticmethod
     def list_products():
