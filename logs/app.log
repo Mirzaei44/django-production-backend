@@ -37,3 +37,9 @@ INFO 2026-03-26 13:42:38,794 autoreload Watching for file changes with StatReloa
 INFO 2026-03-26 13:46:42,819 autoreload Watching for file changes with StatReloader
 INFO 2026-03-26 13:49:07,676 autoreload Watching for file changes with StatReloader
 INFO 2026-03-26 13:52:43,229 autoreload Watching for file changes with StatReloader
+INFO 2026-03-26 13:53:50,537 autoreload /app/config/__init__.py changed, reloading.
+INFO 2026-03-26 13:53:50,962 autoreload /Users/mohamadmirzaei/pro_backend_project/config/__init__.py changed, reloading.
+INFO 2026-03-26 13:53:53,140 autoreload Watching for file changes with StatReloader
+INFO 2026-03-26 13:53:59,531 autoreload /Users/mohamadmirzaei/pro_backend_project/config/settings.py changed, reloading.
+INFO 2026-03-26 13:53:59,865 autoreload Watching for file changes with StatReloader
+INFO 2026-03-26 13:55:05,444 autoreload Watching for file changes with StatReloader
