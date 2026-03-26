@@ -14,4 +14,4 @@ COPY . .
 
 RUN mkdir -p logs
 
-CMD ["python", "manage.py", "runserver", "0.0.0.0:8000"]
+CMD ["gunicorn", "config.wsgi:application", "-c", "gunicorn.conf.py"]
