@@ -7,7 +7,7 @@ class ProductSerializer(serializers.ModelSerializer):
 
     class Meta:
         model = Product
-        fields = ["id", "name", "description", "price", "created_at"]
+        fields = ["id", "name", "description", "price", "is_active", "created_at"]
 
     def create(self, validated_data):
         user = self.context["request"].user
